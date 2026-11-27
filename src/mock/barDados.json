@@ -6,27 +6,27 @@
     },
     {
         "label": "Fevereiro",
-        "meta": 120,
-        "atingido": 80
+        "meta": 150,
+        "atingido": 100
     },
     {
         "label": "Março",
-        "meta": 120,
-        "atingido": 80
+        "meta": 180,
+        "atingido": 130
     },
     {
         "label": "Abril",
-        "meta": 120,
-        "atingido": 80
+        "meta": 140,
+        "atingido": 90
     },
     {
         "label": "Maio",
-        "meta": 120,
-        "atingido": 80
+        "meta": 220,
+        "atingido": 160
     },
     {
-        "label": "Janeiro",
-        "meta": 120,
-        "atingido": 80
+        "label": "Junho",
+        "meta": 200,
+        "atingido": 140
     }
 ]
